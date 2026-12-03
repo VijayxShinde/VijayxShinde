@@ -160,15 +160,6 @@ August 2020 – June 2023
 - Developing LLM and retrieval-based applications
 - Improving Git, testing, and project reproducibility
 
----
-
-## GitHub Statistics
-
-![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=VijayxShinde&show_icons=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VijayxShinde&layout=compact&theme=transparent)
-
----
 
 ## Connect
 
