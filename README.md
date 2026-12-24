@@ -1,8 +1,8 @@
 # Vijay Shinde
 
-**AI/ML Engineer | Computer Engineering Graduate | Python | Machine Learning | Deep Learning**
+**AI/ML & Data Engineer · B.E. Computer Engineering**
 
-B.E. Computer Engineering graduate interested in applied machine learning, data engineering, generative AI, and production-focused AI systems.
+I build end-to-end machine learning, data engineering, and agentic AI systems — from raw ingestion pipelines and leakage-free modeling to streaming inference and live web apps.
 
 [LinkedIn](https://www.linkedin.com/in/vijay-shinde-1a6b58292) · [GitHub](https://github.com/VijayxShinde) · [Portfolio](https://vijayxshinde.github.io/) · [ORCID](https://orcid.org/0009-0007-6962-0274) · [Email](mailto:vijayxshinde@gmail.com)
 
@@ -10,165 +10,126 @@ B.E. Computer Engineering graduate interested in applied machine learning, data 
 
 ## About Me
 
-Computer Engineering graduate with a foundation in machine learning, artificial intelligence, data analysis, cloud computing, cybersecurity, and distributed systems.
+I’m a Computer Engineering graduate who likes taking ML ideas all the way to working software. Most of my time goes into combining data pipelines, predictive models, explainability, and practical user interfaces rather than stopping at a notebook.
 
-I enjoy building complete projects that combine:
-
-- Machine-learning models
-- Data preprocessing and pipelines
-- Explainable AI
-- REST APIs and application interfaces
-- Real-world datasets
-- Testing, documentation, and deployment
-
-I am currently improving my machine-learning evaluation skills and expanding my experience with MLOps, PyTorch, FastAPI, Docker, and LLM applications.
+Across my projects I focus on:
+- Clean data pipelines with strict data-leakage checks and proper time-based evaluation
+- Classical ML, time-series forecasting, and explainable risk scoring
+- Streaming data architectures (Kafka, Spark, Airflow) and cloud storage (AWS S3 & EC2)
+- Tool-calling AI assistants grounded in real model outputs instead of guesswork
+- Automated tests, Dockerized setups, and clear documentation
 
 ---
 
-## Featured Project
+## Featured Projects
 
-### AI-Driven Risk Prediction and Mitigation Framework
+### 1. ResilientSupply AI — Supply Chain Disruption Prediction & Agentic Mitigation
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black)](https://github.com/VijayxShinde/ResilientAI-SupplyChain-With-AgenticAI)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://github.com/VijayxShinde/ResilientAI-SupplyChain-With-AgenticAI/blob/main/LICENSE)
+
+An end-to-end supply chain risk platform that predicts shipment disruptions in real time, forecasts upcoming delay windows, and uses a tool-calling Gemini copilot to compare concrete mitigation options.
+
+**What it does**
+- Orchestrates raw multi-table ingestion and batch ETL into **AWS S3** with **Apache Airflow** and **PySpark**
+- Enforces strict zero-leakage guardrails (lagged rolling features, chronological train/replay splits, automated pytest checks)
+- Trains and benchmarks classification (`will_be_disrupted`) and regression (`shipping_delay_days`) models using **PySpark MLlib** & **Scikit-learn**
+- Replays held-out shipment telemetry through **Apache Kafka** and **Spark Structured Streaming** for live risk scoring
+- Combines live ML alerts with real-world disruption signals (**GDELT** news, **GDACS** disasters, and **Open-Meteo** port weather)
+- Runs a **12-week Holt-Winters forecast** with 80% confidence bands and a **Gemini Agentic Copilot** backed by 5 model-driven what-if tools (rerouting, supplier switching, and ranked cost/delay/CO₂ trade-offs)
+- Packaged with **Docker Compose** for deployment on **AWS EC2** with an interactive **Streamlit** command center
+
+**Stack:** `Python` `PySpark` `Spark Structured Streaming` `Apache Kafka` `Apache Airflow` `Scikit-learn` `Google Gemini (Tool Calling)` `AWS S3` `AWS EC2` `Docker` `Streamlit` `Plotly` `Pytest`
+
+---
+
+### 2. AI-Driven Risk Prediction and Mitigation Framework
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-blue)](https://ai-risk-prediction-framework.streamlit.app/)
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black)](https://github.com/VijayxShinde/ai-risk-prediction-framework)
 
-An end-to-end application for predicting, explaining, and analyzing project risks using Jira-style ticket data.
+An end-to-end application for predicting, explaining, and analyzing project delivery risks from Jira-style ticket data.
 
-**Features**
+**What it does**
+- Multi-tier (Low / Medium / High) risk classification with **XGBoost**
+- Per-prediction **SHAP** explainability and **Isolation Forest** anomaly detection
+- **Prophet** time-series forecasting and **spaCy** NLP ticket analysis
+- Interactive What-If scenario simulation and AI-assisted mitigation suggestions
+- **Jira REST API & OAuth** integration with SQLite authentication and audit trails
 
-- Low, Medium, and High-risk classification
-- XGBoost-based prediction
-- SHAP explainability
-- Isolation Forest anomaly detection
-- Prophet time-series forecasting
-- NLP-based ticket analysis
-- What-If scenario simulation
-- Jira REST API and OAuth integration
-- Streamlit dashboard
-- SQLite authentication and audit trails
-- AI-generated mitigation recommendations
-
-**Technologies**
-
-`Python` `XGBoost` `Scikit-learn` `SHAP` `Prophet` `spaCy` `Pandas` `NumPy` `Streamlit` `SQLite` `Jira REST API`
+**Stack:** `Python` `XGBoost` `Scikit-learn` `SHAP` `Prophet` `spaCy` `Pandas` `NumPy` `Streamlit` `SQLite` `Jira REST API`
 
 ---
 
 ## Technical Skills
 
-### Programming
-
-`Python` `Java` `C++` `R` `SQL` `Linux` `Git`
-
-### Machine Learning and AI
-
-`Scikit-learn` `XGBoost` `SHAP` `Natural Language Processing` `Predictive Analytics` `Explainable AI`
-
-`PyTorch` `TensorFlow` `Keras` `Hugging Face`
-
-*PyTorch and Hugging Face are included for academic and guided learning exposure.*
-
-### Data and Distributed Systems
-
-`Pandas` `NumPy` `Apache Spark` `Apache Hadoop` `Apache Hive`
-
-`Apache Kafka` `Apache Airflow` `PostgreSQL` `MySQL`
-
-### Cloud and DevOps
-
-`AWS` `AWS EC2` `AWS S3` `AWS Lambda` `AWS SageMaker`
-
-`AWS CloudFormation` `AWS IAM` `AWS CloudWatch` `Docker`
-
-### Cybersecurity
-
-`Network Security` `Penetration Testing` `Wireshark` `Burp Suite` `Nmap`
-
-`Digital Forensics` `SQL Injection Analysis` `XSS Analysis` `Splunk` `ELK Stack`
-
----
-
-## Certifications and Training
-
-- AWS Cloud Quest: Machine Learning Trained
-- AWS Cloud Quest: Cloud Practitioner — Training Badge
-- AWS Academy Graduate — AWS Academy Cloud Foundations
-- EC-Council Digital Forensics Essentials
-- Google AI Essentials
-- Foundations of Cybersecurity
-- Play It Safe: Manage Security Risks
-- Connect and Protect: Networks and Network Security
-
-> AWS Cloud Quest and AWS Academy items are guided training badges and should not be represented as AWS professional certifications.
-
----
-
-## Education
-
-**Sinhgad College of Engineering**
-
-Bachelor of Engineering — Computer Engineering  
-September 2023 – June 2026
-
-**Government Polytechnic, Yavatmal**
-
-Diploma — Computer Engineering  
-August 2020 – June 2023
+- **Languages:** `Python` `SQL` `Java` `C++` `R` `Linux` `Git`
+- **Machine Learning & GenAI:** `Scikit-learn` `XGBoost` `PySpark MLlib` `SHAP` `Prophet` `Time-Series Forecasting` `NLP` `Agentic AI & Tool Calling (Gemini)` `Explainable AI`  
+  *(Academic & guided exposure: `PyTorch` `TensorFlow` `Keras` `Hugging Face`)*
+- **Data Engineering & Streaming:** `Apache Spark` `Spark Structured Streaming` `Apache Kafka` `Apache Airflow` `Apache Hadoop` `Apache Hive` `Pandas` `NumPy` `PyArrow` `PostgreSQL` `MySQL`
+- **Cloud & DevOps:** `AWS EC2` `AWS S3` `AWS IAM` `AWS Lambda` `AWS SageMaker` `AWS CloudFormation` `AWS CloudWatch` `Docker` `Docker Compose` `Pytest`
+- **Security & Networking:** `Network Security` `Wireshark` `Nmap` `Burp Suite` `Splunk` `ELK Stack` `SQLi & XSS Testing` `Digital Forensics`
 
 ---
 
 ## Experience
 
 ### Cyber Security Intern — CODTECH IT Solutions
+*December 2024 – January 2025*
 
-**December 2024 – January 2025**
-
-- Built Python and C++ security utilities
-- Worked with file integrity monitoring
-- Developed SQL injection and XSS testing tools
-- Built a modular penetration-testing toolkit
-- Used AES-256 encryption utilities
-- Worked with Wireshark, Nmap, Burp Suite, Splunk, and the ELK Stack
-- Improved debugging and system-analysis skills
+- Built Python and C++ security utilities, including file integrity monitoring and AES-256 encryption helpers
+- Developed SQL injection and XSS testing scripts alongside a modular penetration-testing toolkit
+- Analyzed network traffic and logs using Wireshark, Nmap, Burp Suite, Splunk, and the ELK Stack
 
 ### Internet of Things Intern — Symphonix IT Services LLP
+*July 2022 – August 2022*
 
-**July 2022 – August 2022**
+- Programmed Arduino-based embedded prototypes integrating temperature, motion, gas, IR, and ultrasonic sensors
+- Built lightweight web-controlled monitoring dashboards and calibrated circuits for better sensor reliability
 
-- Programmed Arduino-based embedded systems
-- Integrated temperature, motion, gas, IR, and ultrasonic sensors
-- Built IoT automation and monitoring prototypes
-- Designed basic web-controlled monitoring dashboards
-- Debugged circuits and improved sensor accuracy
+---
+
+## Education
+
+- **Sinhgad College of Engineering** — B.E. in Computer Engineering *(Sep 2023 – Jun 2026)*
+- **Government Polytechnic, Yavatmal** — Diploma in Computer Engineering *(Aug 2020 – Jun 2023)*
+
+---
+
+## Certifications & Training
+
+- AWS Cloud Quest: Machine Learning *(Training Badge)*
+- AWS Cloud Quest: Cloud Practitioner *(Training Badge)*
+- AWS Academy Graduate — Cloud Foundations
+- EC-Council Digital Forensics Essentials
+- Google AI Essentials
+- Google Cybersecurity Certificates *(Foundations of Cybersecurity, Manage Security Risks, Networks & Network Security)*
+
+> *Note: AWS Cloud Quest and AWS Academy items are hands-on training badges, not AWS Associate/Professional exam certifications.*
 
 ---
 
 ## Achievement
 
-**Third Prize — IdeaSpark Competition**
+- **Third Prize — IdeaSpark Competition**
 
 ---
 
-## Current Focus
+## What I’m Working On Right Now
 
-- Improving ML evaluation and preventing data leakage
-- Building regression and classification models from scratch
-- Strengthening Python, SQL, data structures, and algorithms
-- Learning PyTorch and transformer fundamentals
-- Building FastAPI machine-learning services
-- Learning Docker and MLflow
-- Developing LLM and retrieval-based applications
-- Improving Git, testing, and project reproducibility
+- Deploying and scaling real-time ML pipelines on AWS EC2 + S3 with Docker
+- Building FastAPI model-serving backends and MLflow experiment tracking
+- Deepening PyTorch, transformer fundamentals, and retrieval/tool-grounded LLM workflows
+- Writing stronger tests, cleaner evaluation loops, and reproducible data projects
 
+---
 
 ## Connect
 
-- LinkedIn: https://www.linkedin.com/in/vijay-shinde-1a6b58292
-- GitHub: https://github.com/VijayxShinde
-- Portfolio: https://vijayxshinde.github.io/
-- ORCID: https://orcid.org/0009-0007-6962-0274
-- Email: vijayxshinde@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/vijay-shinde-1a6b58292
+- **GitHub:** https://github.com/VijayxShinde
+- **Portfolio:** https://vijayxshinde.github.io/
+- **ORCID:** https://orcid.org/0009-0007-6962-0274
+- **Email:** vijayxshinde@gmail.com
 
----
-
-Open to opportunities in applied machine learning, data engineering, MLOps, generative AI, and software engineering.
+Open to roles in **Applied Machine Learning, Data Engineering, MLOps, Generative AI, and Software Engineering**.
